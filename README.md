@@ -32,26 +32,22 @@
 ## 安装
 
 ```bash
-dsh plugin --profile web add github:Hunter1994/dshpluginsdemo
+dsh plugin --profile web add github:Hunter1994/clock-widget
 ```
 
 > 本插件未发布 NPM 包，以上为源码安装命令（复制到终端执行即可）。也可用下面的本地方式安装。
 
-### 方式一：从本地目录安装
+### 从本地目录安装
 
 1. 克隆本仓库：
 
    ```bash
-   git clone https://github.com/Hunter1994/dshpluginsdemo
+   git clone https://github.com/Hunter1994/clock-widget
    ```
 
-2. 在 DSH Web GUI 中打开 **Plugins** 页面，选择 **Add plugin**，指定本地包目录 `dshpluginsdemo/clock-widget` 完成安装；或者在你的 agent 会话中直接让 DSH 执行 `plugin_manager` 的 `install_bundle`，`target` 传该目录的绝对路径。
+2. 在 DSH Web GUI 中打开 **Plugins** 页面，选择 **Add plugin**，指定克隆下来的本地目录完成安装；或者在你的 agent 会话中直接让 DSH 执行 `plugin_manager` 的 `install_bundle`，`target` 传该目录的绝对路径。
 
 3. 安装后插件默认启用，对所有会话生效，重启后仍保留。若列表中该行为 `disabled`，在 **Plugins** 页面手动启用即可。
-
-### 方式二：通过本仓库的插件索引安装
-
-本仓库根目录的 [index.json](../index.json) 是插件索引（含版本 1.0.0 的 git source 指向）。已添加该索引的 DSH 安装可直接从中安装 `@local/clock-widget`。
 
 ## 使用
 

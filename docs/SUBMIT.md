@@ -3,14 +3,14 @@
 标题格式：
 
 ```
-[插件提交] Hunter1994/dshpluginsdemo — 在消息输入框下方显示每秒刷新的实时时钟
+[插件提交] Hunter1994/clock-widget — 在消息输入框下方显示每秒刷新的实时时钟
 ```
 
 正文：
 
 ```markdown
 ### 仓库地址
-https://github.com/Hunter1994/dshpluginsdemo
+https://github.com/Hunter1994/clock-widget
 
 ### 收录声明（必须）
 在 README 中加入下面这一行，链接指向 https://dsh-plugin.org/；缺少这一行的仓库不会被收录：
@@ -26,7 +26,7 @@ https://github.com/Hunter1994/dshpluginsdemo
 状态栏与小组件
 
 ### 安装命令
-dsh plugin --profile web add github:Hunter1994/dshpluginsdemo
+dsh plugin --profile web add github:Hunter1994/clock-widget
 
 ### 兼容与运行要求
 DeepSeek Harness >= 0.2.3-alpha.2（engines.dsh）；仅 Web 客户端（dsh.client.platform: web）
@@ -35,7 +35,7 @@ DeepSeek Harness >= 0.2.3-alpha.2（engines.dsh）；仅 Web 客户端（dsh.cli
 MIT
 
 ### 截图 / 演示
-![时钟挂件效果](https://raw.githubusercontent.com/Hunter1994/dshpluginsdemo/main/clock-widget/docs/screenshot.png)
+![时钟挂件效果](https://raw.githubusercontent.com/Hunter1994/clock-widget/main/docs/screenshot.png)
 安装后消息输入框下方出现 🕒 与实时时间（每秒刷新）。
 
 ### 补充说明
