@@ -3,6 +3,12 @@
   "version": "1.0.0",
   "description": "A DeepSeek Harness decoration plugin that shows a live clock below the message composer, updating every second.",
   "license": "MIT",
+  "keywords": ["dsh-plugin", "deepseek-harness", "clock", "widget", "decoration"],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Hunter1994/clock-widget.git"
+  },
+  "homepage": "https://github.com/Hunter1994/clock-widget#readme",
   "type": "module",
   "engines": {
     "dsh": "^0.2.3-alpha.2"

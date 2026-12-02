@@ -48,6 +48,9 @@ MIT
 - [x] README 包含安装命令
 - [x] 插件导出 apply(ctx) 模块
 - [x] 仓库根目录包含 package.json
+- [x] package.json 的 repository 字段与 owner/repo 一致（https://github.com/Hunter1994/clock-widget）
+- [x] engines.dsh 已声明（^0.2.3-alpha.2）
+- [ ] 安装命令已在隔离/本地环境验证（可选加分项：安装 → 注册 → 卸载全流程）
 ```
 
 ## 收录后还需在 GitHub 上确认的操作
