@@ -4,6 +4,19 @@
 
 > A DeepSeek Harness (DSH) decoration plugin that shows a live clock below the message composer, updating every second.
 
+## 收录声明
+
+本项目授权 [DSH Plugin](https://dsh-plugin.org/) 收录本仓库，并在该站展示插件信息。
+
+## 一句话价值
+
+安装后，Web 界面消息输入框下方多出一个每秒刷新的实时时钟，打字、发消息时随时可见当前时间。
+
+## 能力分类
+
+- 一级分类：界面与体验（interface）
+- 二级分类：状态栏与小组件
+
 ## 这个插件能做什么
 
 - 在 Web 客户端（Client）的 `conversation.composer.dock` 插槽——即消息输入框下方的停靠区——注入一个时钟条目（id：`clock-widget`，order：5），与内置的 `activity`、`usage` 条目并列显示。
@@ -16,13 +29,15 @@
 - 不支持自定义时间格式或时区（当前跟随浏览器 locale）。
 - 不提供配置、命令或工具，仅作界面装饰。
 
-## 环境要求
-
-- DeepSeek Harness **>= 0.2.3-alpha.2**（见 `package.json` 的 `engines.dsh`）。
-
 ## 安装
 
-### 方式一：从本地目录安装（推荐用于本仓库）
+```bash
+dsh plugin --profile web add github:Hunter1994/dshpluginsdemo
+```
+
+> 本插件未发布 NPM 包，以上为源码安装命令（复制到终端执行即可）。也可用下面的本地方式安装。
+
+### 方式一：从本地目录安装
 
 1. 克隆本仓库：
 
@@ -42,6 +57,18 @@
 
 无需任何操作。安装并启用后，刷新（或新开）一个会话页面，输入框下方即会出现 🕒 与实时时间；输入内容、发送消息时它持续每秒更新。禁用或卸载插件后该条目随之消失。
 
+## 效果截图
+
+![时钟挂件效果](docs/screenshot.png)
+
+安装后消息输入框下方的停靠区会多出一个 🕒 时钟条目（图中高亮处），每秒刷新当前时间。
+
+## 兼容与风险说明
+
+- **兼容**：DeepSeek Harness **>= 0.2.3-alpha.2**（见 `package.json` 的 `engines.dsh`）；仅支持 Web 客户端（`dsh.client.platform: web`），浏览器需支持 ES Module 与 React。
+- **权限**：无。纯前端展示，不请求任何外部服务、不读写文件或会话数据、无 Host 侧逻辑与配置项。
+- **已知限制**：时间格式跟随浏览器 locale，暂不支持自定义时区或格式。
+
 ## 目录结构
 
 ```
@@ -52,7 +79,9 @@ clock-widget/
 ├── client.js           # Client 半边：React 时钟组件 + dock 槽注册
 ├── locale/             # zh / en 本地化标题与描述
 ├── icon.svg            # 插件图标
-└── docs/DETAIL.md      # 插件详情页文档
+├── docs/DETAIL.md      # 插件详情页文档
+├── docs/screenshot.png # 效果截图
+└── LICENSE             # MIT 许可证
 ```
 
 ## 已验证行为
@@ -66,4 +95,4 @@ clock-widget/
 
 ## License
 
-同本仓库（见仓库根目录）。
+[MIT](./LICENSE)
