@@ -8,6 +8,8 @@
 
 本项目授权 [DSH Plugin](https://dsh-plugin.org/) 收录本仓库，并在该站展示插件信息。
 
+[![Listed on dsh-plugin.org](https://dsh-plugin.org/badges/listed.svg)](https://dsh-plugin.org/plugins/hunter1994/clock-widget)
+
 ## 一句话价值
 
 安装后，Web 界面消息输入框下方多出一个每秒刷新的实时时钟，打字、发消息时随时可见当前时间。
